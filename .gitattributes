@@ -1,0 +1,86 @@
+# Flipper Zero Development Boilerplate .gitattributes
+
+# Ensure consistent line endings
+* text=auto
+*.js text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.c text eol=lf
+*.h text eol=lf
+*.cpp text eol=lf
+*.hpp text eol=lf
+*.py text eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.bmp binary
+*.ico binary
+*.svg binary
+*.fap binary
+*.elf binary
+*.bin binary
+*.hex binary
+*.dfu binary
+*.o binary
+*.a binary
+*.so binary
+*.dll binary
+*.exe binary
+
+# Archive files
+*.zip binary
+*.tar binary
+*.tar.gz binary
+*.rar binary
+*.7z binary
+
+# Documentation
+*.md linguist-documentation
+docs/** linguist-documentation
+README.md linguist-documentation
+CHANGELOG.md linguist-documentation
+CONTRIBUTING.md linguist-documentation
+
+# Generated files
+build/** linguist-generated
+dist/** linguist-generated
+*.fap linguist-generated
+*.elf linguist-generated
+*.bin linguist-generated
+*.hex linguist-generated
+*.dfu linguist-generated
+
+# Large files
+*.fap filter=lfs diff=lfs merge=lfs -text
+*.elf filter=lfs diff=lfs merge=lfs -text
+*.bin filter=lfs diff=lfs merge=lfs -text
+*.hex filter=lfs diff=lfs merge=lfs -text
+*.dfu filter=lfs diff=lfs merge=lfs -text
+
+# Language detection
+*.c linguist-language=C
+*.h linguist-language=C
+*.cpp linguist-language=C++
+*.hpp linguist-language=C++
+*.js linguist-language=JavaScript
+*.py linguist-language=Python
+*.md linguist-language=Markdown
+*.json linguist-language=JSON
+*.yaml linguist-language=YAML
+*.yml linguist-language=YAML
+
+# Diff settings
+*.c diff=cpp
+*.h diff=cpp
+*.cpp diff=cpp
+*.hpp diff=cpp
+*.js diff=javascript
+*.py diff=python
+*.md diff=markdown
+*.json diff=json

@@ -1,0 +1,48 @@
+{
+  "name": "flipper-games",
+  "version": "1.0.0",
+  "description": "Flipper Zero game development with Momentum firmware",
+  "main": "index.js",
+  "scripts": {
+    "start": "node scripts/dev-server.js",
+    "build": "node scripts/build.js",
+    "test": "node scripts/test.js",
+    "lint": "eslint scripts/ apps/",
+    "format": "prettier --write scripts/ apps/",
+    "create-app": "node scripts/create-app.js",
+    "flash": "node scripts/flash.js"
+  },
+  "keywords": [
+    "flipper-zero",
+    "momentum-firmware",
+    "games",
+    "development",
+    "javascript",
+    "c"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "@next-flip/fz-sdk-mntm": "^0.1.0",
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0",
+    "nodemon": "^3.0.0"
+  },
+  "dependencies": {
+    "commander": "^11.0.0",
+    "inquirer": "^9.0.0",
+    "chalk": "^5.0.0",
+    "ora": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/flipper-games.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/flipper-games/issues"
+  },
+  "homepage": "https://github.com/yourusername/flipper-games#readme"
+}
